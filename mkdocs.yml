@@ -3,7 +3,7 @@ site_url: https://java-ngrok.alexlaird.com/
 repo_url: https://github.com/alexdlaird/java-ngrok
 site_description: "The complete ngrok agent for Java: programmatic tunnels for ingress, inspection, webhooks, demos, and APIs."
 site_author: Alex Laird
-copyright: 2021-2025, Alex Laird
+copyright: "2021-{year}, Alex Laird"
 site_dir: build/site
 nav:
   - Basic Usage:
