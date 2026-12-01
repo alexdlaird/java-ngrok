@@ -1,8 +1,4 @@
-/*
- * Copyright (c) 2021-2024 Alex Laird
- *
- * SPDX-License-Identifier: MIT
- */
+// SPDX-License-Identifier: MIT
 
 /**
  * This package contains functionality related to <code>java-ngrok</code> configuration. Start at
