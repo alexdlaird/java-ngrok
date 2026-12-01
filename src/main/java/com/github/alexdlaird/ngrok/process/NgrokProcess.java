@@ -1,8 +1,4 @@
-/*
- * Copyright (c) 2021-2025 Alex Laird
- *
- * SPDX-License-Identifier: MIT
- */
+// SPDX-License-Identifier: MIT
 
 package com.github.alexdlaird.ngrok.process;
 
@@ -44,7 +40,7 @@ import static java.util.Objects.nonNull;
  * {@link JavaNgrokConfig}.
  *
  * <p>For usage examples, see
- * <a href="https://alexdlaird.github.io/java-ngrok/" target="_blank"><code>java-ngrok</code>'s documentation</a>.
+ * <a href="https://java-ngrok.alexlaird.com/" target="_blank"><code>java-ngrok</code>'s documentation</a>.
  */
 public class NgrokProcess {
 

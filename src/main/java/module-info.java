@@ -1,8 +1,4 @@
-/*
- * Copyright (c) 2021-2025 Alex Laird
- *
- * SPDX-License-Identifier: MIT
- */
+// SPDX-License-Identifier: MIT
 
 /**
  * This module contains a Java wrapped for <code>ngrok</code> that manages its own binary.

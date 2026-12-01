@@ -5,12 +5,12 @@ plugins {
     id "idea"
     id "com.adarshr.test-logger" version "4.0.0"
     id "checkstyle"
-    id "com.github.spotbugs" version "6.5.13"
-    id "org.jreleaser" version "1.26.0"
+    id "com.github.spotbugs" version "6.5.15"
+    id "org.jreleaser" version "1.27.0"
 }
 
 group = "com.github.alexdlaird"
-version = "4.0.4"
+version = "4.0.5"
 
 java {
     withJavadocJar()
@@ -31,7 +31,7 @@ dependencies {
     implementation "org.slf4j:slf4j-api:2.0.20"
     testImplementation "org.slf4j:slf4j-simple:2.0.20"
     testImplementation "org.junit.jupiter:junit-jupiter-api:5.13.4"
-    testImplementation "org.mockito:mockito-core:5.24.0"
+    testImplementation "org.mockito:mockito-core:5.25.0"
     testImplementation "org.hamcrest:hamcrest:3.0"
     testImplementation "org.junit-pioneer:junit-pioneer:2.3.0"
     testRuntimeOnly "org.junit.jupiter:junit-jupiter-engine:5.13.4"
@@ -128,11 +128,11 @@ publishing {
             pom {
                 name = project.name
                 description = "The complete ngrok agent for Java: programmatic tunnels for ingress, inspection, webhooks, demos, and APIs"
-                url = "https://alexdlaird.github.io/java-ngrok/"
+                url = "https://java-ngrok.alexlaird.com/"
                 licenses {
                     license {
                         name = "MIT"
-                        url = "https://github.com/alexdlaird/java-ngrok/blob/master/LICENSE"
+                        url = "https://github.com/alexdlaird/java-ngrok/blob/main/LICENSE"
                         distribution = "repo"
                     }
                 }
